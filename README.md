@@ -10,7 +10,7 @@ Estoy abierto a prácticas, colaboraciones y proyectos, tanto en la industria co
 
 ### Enfoques actuales
 
-- 🔬 **Explog**: investigación en matemáticas experimentales sobre el flujo de Ricci ([explog.xyz](https://explog.xyz)).
+- 🔬 **Explog**: matemáticas experimentales, con el teorema de Erdős–Kac y la teoría geométrica de las burbujas ([jerofax.github.io/explog](https://jerofax.github.io/explog/)).
 - 🧠 Machine learning científico, en especial *Physics-Informed Neural Networks* (PINNs), y computación cuántica.
 - 📈 Optimización no lineal aplicada a energías renovables y modelamiento matemático.
 - 👨‍🏫 Diseño y dicto cursos de Python, R, MATLAB y Excel para la comunidad universitaria en la Biblioteca Efe Gómez.
